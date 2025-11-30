@@ -58,7 +58,7 @@ export const ROLE_METADATA: Record<Role, { name: string; description: string; te
     },
     TANNER: {
         name: "吊り人",
-        description: "処刑されると勝利します。",
+        description: "処刑された時に勝利します。人狼と疑われるように行動しましょう。",
         team: "TANNER",
         image: "/images/tanner.png",
     },
